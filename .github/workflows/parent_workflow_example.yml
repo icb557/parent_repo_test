@@ -1,0 +1,8 @@
+name: PARENT_WORFLOW_FOR_CISCAT
+
+on:
+  workflow_dispatch:
+
+jobs:
+  call-ciscat-workflow:
+    uses: icb557/child_repo_test/.github/workflows/ciscat_rules_processing.yml@main
